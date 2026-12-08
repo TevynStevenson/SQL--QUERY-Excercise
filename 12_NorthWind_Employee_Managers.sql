@@ -1,0 +1,5 @@
+SELECT
+*
+FROM
+EMPLOYEES
+WHERE Title LIKE '%manager%'

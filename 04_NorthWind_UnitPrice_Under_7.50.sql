@@ -1,0 +1,5 @@
+SELECT
+unitPrice
+FROM
+PRODUCTS
+WHERE unitPrice < 7.50
